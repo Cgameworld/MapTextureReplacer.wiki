@@ -88,7 +88,7 @@ Open up the terminal (cmd) and paste a command with this format in:
 Explanation:
 
 * ModPublisherFullPath: Path to the Cities: Skylines 2 mod publisher, usally this is `C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\StreamingAssets\~Tooling~\ModPublisher\ModPublisher.exe`
-* ModPublisherCommand: Mode to publish, for new texture pack uploads use `Publish` to update use `NewVersion`
+* ModPublisherCommand: Mode to publish, for new texture pack uploads use `Publish`, to update use `NewVersion`
 * PublishConfigurationFullPath: Path to the PublishConfiguration.xml file in your Texture Pack
 * PDXAccountDataFullPath: Path to your pdx_account.txt file
 * ContentFullPath: Path to your folder with the Map Textures and maptextureconfig.json file
