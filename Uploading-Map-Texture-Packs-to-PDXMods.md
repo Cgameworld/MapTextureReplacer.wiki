@@ -1,5 +1,3 @@
-# Texture Pack Creation
-
 This guide explains how you can upload your own map texture pack to PDXmods by using how the Desert Map Theme was published as an example
 
 ## Folder Structure
