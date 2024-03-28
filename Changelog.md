@@ -1,6 +1,6 @@
 # Changelog
 
-# v2.1.1
+## v2.1.1
 - Fix for UI button icon scaling bug
 
 ## 2.1
