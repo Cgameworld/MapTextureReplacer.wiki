@@ -83,7 +83,7 @@ Currently the game has no way in the UI to upload custom packages, nor does mods
 
 Open up the terminal (cmd) and paste a command with this format in: 
 
-`$(ModPublisherFullPath)" $(ModPublisherCommand) "$(PublishConfigurationFullPath)" -l "$(PDXAccountDataFullPath)" -c "$(ContentFullPath)" -v`
+`"$(ModPublisherFullPath)" "$(ModPublisherCommand)" "$(PublishConfigurationFullPath)" -l "$(PDXAccountDataFullPath)" -c "$(ContentFullPath)" -v`
 
 Explanation:
 
