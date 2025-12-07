@@ -5,7 +5,7 @@ Workflow:
 1) Click "Environment"
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/c0044ee6-64aa-4608-ba47-ad0480cf7caf" />
 
-2) In the opened panel, scroll down to terrain rendering settings and create a new terrain render settings prefab
+2) In the opened panel, scroll down to terrain rendering settings and create a new terrain render settings prefab by clicking "Edit Terrain Rendering Settings".
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/7008ff2d-d383-4fe5-a74e-a3caa2a6f464" />
 
 3) Save the prefab package by clicking on the three dots next to "Environment" in the workspace window and click "Share Terrain Render Settings prefab".
