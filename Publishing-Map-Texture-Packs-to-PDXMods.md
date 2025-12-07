@@ -3,13 +3,13 @@ As of the 1.5.2f game patch, it's now possible to do this entirely in the vanill
 Workflow:
 
 1) Click "Environment"
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/c0044ee6-64aa-4608-ba47-ad0480cf7caf" />
+<img width="330" alt="image" src="https://github.com/user-attachments/assets/c0044ee6-64aa-4608-ba47-ad0480cf7caf" />
 
 2) In the opened panel, scroll down to terrain rendering settings and create a new terrain render settings prefab by clicking "Edit Terrain Rendering Settings".
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/7008ff2d-d383-4fe5-a74e-a3caa2a6f464" />
+<img width="330" alt="image" src="https://github.com/user-attachments/assets/7008ff2d-d383-4fe5-a74e-a3caa2a6f464" />
 
 3) After configuring, save the prefab package by clicking on the three dots next to "Environment" in the workspace window and click "Share Terrain Render Settings prefab".
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/c5de06a5-f409-4de6-90e3-dce8f96b7de8" />
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/2174487e-5a04-4bde-8987-45c8ade35d66" />
 
 4) Name/save the asset and then build it. The last publishing step can be optionally skipped if you are not sharing to PDXMods.
 5) Restart the game and then a new entry will be selectable in the mod settings ingame
