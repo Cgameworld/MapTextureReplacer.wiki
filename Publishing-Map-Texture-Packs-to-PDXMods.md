@@ -1,4 +1,26 @@
-This guide explains how you can upload your own map texture pack to PDXmods by using how the Desert Map Theme was published as an example
+As of the 1.5.2f game patch, it's now possible to do this entirely in the vanilla editor!
+
+Workflow:
+
+1) Click "Environment"
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c0044ee6-64aa-4608-ba47-ad0480cf7caf" />
+
+2) In the opened panel, scroll down to terrain rendering settings and create a new terrain render settings prefab
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/7008ff2d-d383-4fe5-a74e-a3caa2a6f464" />
+
+3) Save the prefab package by clicking on the three dots next to "Environment" in the workspace window and click "Share Terrain Render Settings prefab".
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/c5de06a5-f409-4de6-90e3-dce8f96b7de8" />
+
+4) Name/save the asset and then build it. The last publishing step can be optionally skipped if you are not sharing to PDXMods.
+5) Restart the game and then a new entry will be selectable in the mod settings ingame
+
+
+***
+
+<details>
+<summary> Pre 1.5.2f Game Patch Instructions</summary>
+<br>   
+Here's how you can upload your own map texture pack to PDXmods by using how the Desert Map Theme was published as an example
 
 ## Folder Structure
 
@@ -104,3 +126,5 @@ Example Finished Command:
 ![image](https://github.com/Cgameworld/MapTextureReplacer/assets/49973689/d68d0fa3-f0bd-4a1d-8665-96a8b7a8c84c)
 
 If everything works right, the publisher will successfully complete and your new map texture pack should appear in PDXmods!
+
+</details>
