@@ -8,7 +8,7 @@ Workflow:
 2) In the opened panel, scroll down to terrain rendering settings and create a new terrain render settings prefab by clicking "Edit Terrain Rendering Settings".
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/7008ff2d-d383-4fe5-a74e-a3caa2a6f464" />
 
-3) Save the prefab package by clicking on the three dots next to "Environment" in the workspace window and click "Share Terrain Render Settings prefab".
+3) After configuring, save the prefab package by clicking on the three dots next to "Environment" in the workspace window and click "Share Terrain Render Settings prefab".
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/c5de06a5-f409-4de6-90e3-dce8f96b7de8" />
 
 4) Name/save the asset and then build it. The last publishing step can be optionally skipped if you are not sharing to PDXMods.
