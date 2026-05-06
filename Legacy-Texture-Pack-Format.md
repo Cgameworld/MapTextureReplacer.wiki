@@ -48,4 +48,4 @@ There's also an optional **`far_tiling_breakpoints`** field that lets the far ti
 
 ## Publishing
 
-Once your pack folder is ready, see the Pre 1.5.2f Game Patch Instructions in [Publishing Map Texture Packs to PDXMods](Publishing-Map-Texture-Packs-to-PDXMods) for the steps to upload it.
+Once your pack folder is ready, see the Pre 1.5.2f Game Patch Instructions in [Publishing Map Texture Packs to PDXMods](Publishing-Map-Texture-Packs-to-PDXMods) for the steps to upload it to PDXMods.
