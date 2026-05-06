@@ -16,8 +16,8 @@ Example `maptextureconfig.json`:
     "pack_name": "Example Pack",
     "far_tiling": "160",
     "far_tiling_breakpoints": [
-        { "height": 250, "far_tiling": 200 },
-        { "height": 1000, "far_tiling": 120 }
+        { "height": 250, "far_tiling": 300 },
+        { "height": 1000, "far_tiling": 220 }
     ]
     "close_tiling": "1600",
     "close_dirt_tiling": "2400",   
@@ -28,6 +28,6 @@ Example `maptextureconfig.json`:
 
 Using the example above:
 
-* Camera **50 m** above ground → far tiling becomes **200** 
-* Camera **500 m** above ground → far tiling becomes **120**
+* Camera **50 m** above ground → far tiling becomes **300** 
+* Camera **500 m** above ground → far tiling becomes **220**
 * Camera **2000 m** above ground → far tiling falls back to the top-level **160**
