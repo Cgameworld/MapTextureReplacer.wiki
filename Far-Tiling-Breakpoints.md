@@ -31,3 +31,7 @@ Using the example above:
 * Camera **50 m** above ground → far tiling becomes **300** 
 * Camera **500 m** above ground → far tiling becomes **220**
 * Camera **2000 m** above ground → far tiling falls back to the top-level **160**
+
+## See Also
+
+* [Legacy Texture Pack Format](Legacy-Texture-Pack-Format)
