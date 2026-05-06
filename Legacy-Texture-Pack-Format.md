@@ -45,6 +45,3 @@ Fields:
 * **close_dirt_tiling** — close distance dirt tiling (default `2400`)
 
 There's also an optional **`far_tiling_breakpoints`** field that lets the far tiling value change automatically based on camera height — see [Far Tiling Breakpoints](Far-Tiling-Breakpoints) for details.
-
-## Publishing
-
