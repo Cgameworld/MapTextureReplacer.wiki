@@ -1,6 +1,6 @@
 ## Folder Layout
 
-A legacy texture pack is made up of a folder containing six PNG files with the following names and one JSON config file. Before the in-editor workflow was added in the 1.5.2f patch this was the main method used to create texture packs.
+A legacy texture pack is made up of a folder containing six PNG files with the following names and one JSON config file.
 
 ```
 MyTexturePack/
