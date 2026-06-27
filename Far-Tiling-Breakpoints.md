@@ -1,3 +1,6 @@
+> [!WARNING]
+> **No longer supported as of mod version 3.0.**
+
 Far tiling breakpoints let your pack automatically change the far tiling value based on how high the camera is above the terrain.
 
 This feature is only supported in legacy texture packs (packs with a `maptextureconfig.json`).
